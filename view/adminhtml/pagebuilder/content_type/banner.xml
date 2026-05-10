@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_PageBuilder:etc/content_type.xsd">
+    <type name="banner">
+        <appearances>
+            <appearance name="collage-left">
+                <elements>
+                    <element name="main">
+                        <attribute name="enable_effect" source="data-pb-effect-enabled"/>
+                        <attribute name="effect_type" source="data-pb-effect"/>
+                        <attribute name="animation_delay" source="data-pb-effect-delay"/>
+                        <attribute name="animation_duration" source="data-pb-effect-duration"/>
+                        <attribute name="animation_once" source="data-pb-effect-once"/>
+                    </element>
+                </elements>
+            </appearance>
+            <appearance name="collage-centered">
+                <elements>
+                    <element name="main">
+                        <attribute name="enable_effect" source="data-pb-effect-enabled"/>
+                        <attribute name="effect_type" source="data-pb-effect"/>
+                        <attribute name="animation_delay" source="data-pb-effect-delay"/>
+                        <attribute name="animation_duration" source="data-pb-effect-duration"/>
+                        <attribute name="animation_once" source="data-pb-effect-once"/>
+                    </element>
+                </elements>
+            </appearance>
+            <appearance name="collage-right">
+                <elements>
+                    <element name="main">
+                        <attribute name="enable_effect" source="data-pb-effect-enabled"/>
+                        <attribute name="effect_type" source="data-pb-effect"/>
+                        <attribute name="animation_delay" source="data-pb-effect-delay"/>
+                        <attribute name="animation_duration" source="data-pb-effect-duration"/>
+                        <attribute name="animation_once" source="data-pb-effect-once"/>
+                    </element>
+                </elements>
+            </appearance>
+            <appearance name="poster">
+                <elements>
+                    <element name="main">
+                        <attribute name="enable_effect" source="data-pb-effect-enabled"/>
+                        <attribute name="effect_type" source="data-pb-effect"/>
+                        <attribute name="animation_delay" source="data-pb-effect-delay"/>
+                        <attribute name="animation_duration" source="data-pb-effect-duration"/>
+                        <attribute name="animation_once" source="data-pb-effect-once"/>
+                    </element>
+                </elements>
+            </appearance>
+        </appearances>
+    </type>
+</config>

@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_PageBuilder:etc/content_type.xsd">
+    <type name="row">
+        <appearances>
+            <appearance name="contained">
+                <elements>
+                    <element name="main">
+                        <attribute name="enable_effect" source="data-pb-effect-enabled"/>
+                        <attribute name="effect_type" source="data-pb-effect"/>
+                        <attribute name="animation_delay" source="data-pb-effect-delay"/>
+                        <attribute name="animation_duration" source="data-pb-effect-duration"/>
+                        <attribute name="animation_once" source="data-pb-effect-once"/>
+                        <attribute name="enable_swipe_drag" source="data-pb-swipe-drag-enabled"/>
+                        <attribute name="swipe_drag_desktop_items" source="data-pb-swipe-drag-desktop-items"/>
+                        <attribute name="swipe_drag_tablet_items" source="data-pb-swipe-drag-tablet-items"/>
+                        <attribute name="swipe_drag_mobile_items" source="data-pb-swipe-drag-mobile-items"/>
+                        <attribute name="swipe_drag_item_gap" source="data-pb-swipe-drag-item-gap"/>
+                    </element>
+                </elements>
+            </appearance>
+            <appearance name="full-width">
+                <elements>
+                    <element name="main">
+                        <attribute name="enable_effect" source="data-pb-effect-enabled"/>
+                        <attribute name="effect_type" source="data-pb-effect"/>
+                        <attribute name="animation_delay" source="data-pb-effect-delay"/>
+                        <attribute name="animation_duration" source="data-pb-effect-duration"/>
+                        <attribute name="animation_once" source="data-pb-effect-once"/>
+                        <attribute name="enable_swipe_drag" source="data-pb-swipe-drag-enabled"/>
+                        <attribute name="swipe_drag_desktop_items" source="data-pb-swipe-drag-desktop-items"/>
+                        <attribute name="swipe_drag_tablet_items" source="data-pb-swipe-drag-tablet-items"/>
+                        <attribute name="swipe_drag_mobile_items" source="data-pb-swipe-drag-mobile-items"/>
+                        <attribute name="swipe_drag_item_gap" source="data-pb-swipe-drag-item-gap"/>
+                    </element>
+                </elements>
+            </appearance>
+            <appearance name="full-bleed">
+                <elements>
+                    <element name="main">
+                        <attribute name="enable_effect" source="data-pb-effect-enabled"/>
+                        <attribute name="effect_type" source="data-pb-effect"/>
+                        <attribute name="animation_delay" source="data-pb-effect-delay"/>
+                        <attribute name="animation_duration" source="data-pb-effect-duration"/>
+                        <attribute name="animation_once" source="data-pb-effect-once"/>
+                        <attribute name="enable_swipe_drag" source="data-pb-swipe-drag-enabled"/>
+                        <attribute name="swipe_drag_desktop_items" source="data-pb-swipe-drag-desktop-items"/>
+                        <attribute name="swipe_drag_tablet_items" source="data-pb-swipe-drag-tablet-items"/>
+                        <attribute name="swipe_drag_mobile_items" source="data-pb-swipe-drag-mobile-items"/>
+                        <attribute name="swipe_drag_item_gap" source="data-pb-swipe-drag-item-gap"/>
+                    </element>
+                </elements>
+            </appearance>
+        </appearances>
+    </type>
+</config>
