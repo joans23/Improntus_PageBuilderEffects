@@ -34,4 +34,25 @@
             <formElements><checkbox><settings><valueMap><map name="false" xsi:type="number">0</map><map name="true" xsi:type="number">1</map></valueMap><prefer>toggle</prefer></settings></checkbox></formElements>
         </field>
     </fieldset>
+    <fieldset name="pb_ai" sortOrder="86">
+        <settings>
+            <label translate="true">AI Content</label>
+            <collapsible>true</collapsible>
+            <opened>false</opened>
+        </settings>
+        <field name="ai_banner_copy_placeholder" sortOrder="10" formElement="input">
+            <argument name="data" xsi:type="array">
+                <item name="config" xsi:type="array">
+                    <item name="default" xsi:type="string">Open the AI generator to create validated banner copy variants.</item>
+                    <item name="disabled" xsi:type="boolean">true</item>
+                </item>
+            </argument>
+            <settings>
+                <dataType>text</dataType>
+                <label translate="true">Generate Banner Copy with AI</label>
+                <notice translate="true">Use the Generate with AI button added below this field. Configure the AI provider in Stores > Configuration > Improntus Extensions > Page Builder Effects.</notice>
+                <dataScope>ai_banner_copy_placeholder</dataScope>
+            </settings>
+        </field>
+    </fieldset>
 </form>

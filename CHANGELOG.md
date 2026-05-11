@@ -13,6 +13,13 @@ All notable changes to `Improntus_PageBuilderEffects` will be documented in this
 
 ### Added
 
+- Added AI Banner Copy Generator service, REST endpoint, adminhtml endpoint and Page Builder Banner modal integration.
+- Added AI configuration fields for default model, default language and request timeout.
+- Added structured AI response normalization for banner variants with length limits and HTML stripping.
+- Added AI content generation base configuration with safe defaults.
+- Added `Helper\Config` for AI configuration access.
+- Added a decoupled `Model\Ai\Client` prepared to call an external endpoint through Magento Curl.
+- Added a conceptual Page Builder Banner admin placeholder for future AI copy generation.
 - Added desktop mouse drag and mobile touch-compatible horizontal scrolling for rows with `Enable Swipe / Drag`.
 - Added no-wrap column track styling for Page Builder columns inside swipe/drag rows so horizontal overflow is generated.
 - Added desktop, tablet, and mobile visible item count controls for swipe/drag rows.

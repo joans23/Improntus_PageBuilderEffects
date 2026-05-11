@@ -1,0 +1,66 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <tab id="improntus_extensions" translate="label" sortOrder="100">
+            <label>Improntus Extensions</label>
+        </tab>
+        <section id="pagebuilder_effects" translate="label" sortOrder="910" showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>Page Builder Effects</label>
+            <tab>improntus_extensions</tab>
+            <resource>Improntus_PageBuilderEffects::config</resource>
+            <group id="ai" translate="label" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>AI Content</label>
+                <comment>Configuration for future Page Builder AI copy generation. No external requests are made unless this feature is enabled and fully configured.</comment>
+                <field id="enable_ai" translate="label" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Enable AI</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="api_endpoint" translate="label comment" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>API Endpoint</label>
+                    <comment>External endpoint URL used by the future AI content generation feature.</comment>
+                    <depends>
+                        <field id="enable_ai">1</field>
+                    </depends>
+                </field>
+                <field id="api_key" translate="label comment" type="obscure" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>API Key</label>
+                    <backend_model>Magento\Config\Model\Config\Backend\Encrypted</backend_model>
+                    <comment>Stored encrypted by Magento. Leave empty until an AI provider is configured.</comment>
+                    <depends>
+                        <field id="enable_ai">1</field>
+                    </depends>
+                </field>
+                <field id="default_model" translate="label comment" type="text" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Default Model</label>
+                    <comment>Model identifier expected by the configured AI provider.</comment>
+                    <depends>
+                        <field id="enable_ai">1</field>
+                    </depends>
+                </field>
+                <field id="default_tone" translate="label" type="select" sortOrder="50" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Default Tone</label>
+                    <source_model>Improntus\PageBuilderEffects\Model\Config\Source\Tone</source_model>
+                    <depends>
+                        <field id="enable_ai">1</field>
+                    </depends>
+                </field>
+                <field id="default_language" translate="label comment" type="text" sortOrder="60" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Default Language</label>
+                    <comment>Default response language, for example es, es_CL or en.</comment>
+                    <depends>
+                        <field id="enable_ai">1</field>
+                    </depends>
+                </field>
+                <field id="request_timeout" translate="label comment" type="text" sortOrder="70" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Request Timeout</label>
+                    <comment>Timeout in seconds for external AI requests.</comment>
+                    <validate>validate-number validate-greater-than-zero</validate>
+                    <depends>
+                        <field id="enable_ai">1</field>
+                    </depends>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>
